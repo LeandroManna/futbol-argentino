@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-29T02:40:58",
+  "generatedAt": "2026-11-29T11:01:12",
   "signature": {
     "name": "leandro manna",
     "portfolio": "https://leandromanna.com"
   },
   "summary": {
-    "matches": 507,
+    "matches": 508,
     "teams": 30,
-    "played": 503,
-    "fixtures": 4,
+    "played": 505,
+    "fixtures": 3,
     "playing": 0,
     "stages": {
       "Apertura": 240,
@@ -18,7 +18,8 @@
       "Apertura - Final": 1,
       "Clausura": 240,
       "Clausura - 8th Finals": 8,
-      "Clausura - Quarter-finals": 4
+      "Clausura - Quarter-finals": 4,
+      "Clausura - Semi-finals": 1
     }
   },
   "standings": {
@@ -33,7 +34,7 @@
       "endDate": "2026-12-14Z",
       "name": "2026"
     },
-    "lastUpdated": "2026-11-29T02:27:24Z",
+    "lastUpdated": "2026-11-29T07:50:49Z",
     "stages": [
       {
         "id": "8jk6tta4w03e78qqgyv1t0n4k",
@@ -41039,8 +41040,8 @@
       "week": "Eliminatoria",
       "stage": "Clausura - Quarter-finals",
       "stageId": "8l2tv8pm4j3pfhyro0q5s4opg",
-      "status": "Fixture",
-      "winner": null,
+      "status": "Played",
+      "winner": "away",
       "home": {
         "id": "a3kgi895b7b3ecfzmoyxbw2pl",
         "name": "Vélez Sarsfield",
@@ -41062,10 +41063,10 @@
         "logo": "assets/icons/escudos/independiente.svg"
       },
       "score": {
-        "home": null,
-        "away": null,
-        "htHome": null,
-        "htAway": null
+        "home": 2,
+        "away": 4,
+        "htHome": 0,
+        "htAway": 0
       },
       "venue": {
         "id": "86tjf697g6ddl07i419fn27wl",
@@ -41074,8 +41075,8 @@
         "lat": "-34.635357444",
         "lng": "-58.520666957"
       },
-      "cardsCount": 0,
-      "substitutionsCount": 0
+      "cardsCount": 4,
+      "substitutionsCount": 12
     },
     {
       "id": "8nxs8zrylaavw55eg47htfqqc",
@@ -41084,8 +41085,8 @@
       "week": "Eliminatoria",
       "stage": "Clausura - Quarter-finals",
       "stageId": "8l2tv8pm4j3pfhyro0q5s4opg",
-      "status": "Fixture",
-      "winner": null,
+      "status": "Played",
+      "winner": "away",
       "home": {
         "id": "2zjoq67ogz8lmaoesxkubxhp6",
         "name": "Instituto",
@@ -41107,10 +41108,10 @@
         "logo": "assets/icons/escudos/river.svg"
       },
       "score": {
-        "home": null,
-        "away": null,
-        "htHome": null,
-        "htAway": null
+        "home": 0,
+        "away": 1,
+        "htHome": 0,
+        "htAway": 1
       },
       "venue": {
         "id": "crymr9q1rvdywoq6nq30126nh",
@@ -41119,8 +41120,8 @@
         "lat": "-31.383720551",
         "lng": "-64.180251360"
       },
-      "cardsCount": 0,
-      "substitutionsCount": 0
+      "cardsCount": 3,
+      "substitutionsCount": 9
     },
     {
       "id": "50in1ig13m3rr3ti0r55w65n8",
@@ -41208,6 +41209,51 @@
         "shortName": "Estadio Alberto José Armando",
         "lat": "-34.635582546",
         "lng": "-58.364637494"
+      },
+      "cardsCount": 0,
+      "substitutionsCount": 0
+    },
+    {
+      "id": "8y1fxvfn6o9nuhdss1fum3k0k",
+      "date": "2026-12-06Z",
+      "time": "",
+      "week": "Eliminatoria",
+      "stage": "Clausura - Semi-finals",
+      "stageId": "8l9uf19lpifo6mxqdi00nksus",
+      "status": "Fixture",
+      "winner": null,
+      "home": {
+        "id": "115foion8jwrvp2e7xif675kx",
+        "name": "River Plate",
+        "clubName": "River Plate",
+        "shortName": "River",
+        "officialName": "CA River Plate",
+        "code": "RIV",
+        "nickname": "Millonario",
+        "logo": "assets/icons/escudos/river.svg"
+      },
+      "away": {
+        "id": "ag3u5yhvyaxwtebl9xp5e2vaa",
+        "name": "Independiente",
+        "clubName": "Independiente",
+        "shortName": "Independiente",
+        "officialName": "CA Independiente",
+        "code": "CAI",
+        "nickname": "El Rojo de Avellaneda",
+        "logo": "assets/icons/escudos/independiente.svg"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null
+      },
+      "venue": {
+        "id": "7xyfskcpghmryithcog91y6y3",
+        "name": "Estadio Monumental",
+        "shortName": "Estadio Monumental",
+        "lat": "-34.545325187",
+        "lng": "-58.449722528"
       },
       "cardsCount": 0,
       "substitutionsCount": 0
@@ -42095,16 +42141,23 @@
       "logo": "assets/icons/escudos/independiente.svg",
       "homeVenue": "Estadio Libertadores de América",
       "stats": {
-        "played": 34,
-        "won": 13,
+        "played": 35,
+        "won": 14,
         "drawn": 11,
         "lost": 10,
-        "goalsFor": 42,
-        "goalsAgainst": 40,
-        "goalDifference": 2,
+        "goalsFor": 46,
+        "goalsAgainst": 42,
+        "goalDifference": 4,
         "upcoming": 1
       },
       "recentMatches": [
+        {
+          "date": "2026-11-28",
+          "stage": "Clausura - Quarter-finals",
+          "home": "Vélez",
+          "away": "Independiente",
+          "score": "2-4"
+        },
         {
           "date": "2026-11-21",
           "stage": "Clausura - 8th Finals",
@@ -42132,13 +42185,6 @@
           "home": "Independiente",
           "away": "Boca",
           "score": "0-1"
-        },
-        {
-          "date": "2026-10-18",
-          "stage": "Clausura",
-          "home": "Racing",
-          "away": "Independiente",
-          "score": "1-1"
         }
       ]
     },
@@ -42211,16 +42257,23 @@
       "logo": "assets/icons/escudos/instituto.svg",
       "homeVenue": "Estadio Monumental Presidente Perón",
       "stats": {
-        "played": 33,
+        "played": 34,
         "won": 17,
         "drawn": 7,
-        "lost": 9,
+        "lost": 10,
         "goalsFor": 45,
-        "goalsAgainst": 33,
-        "goalDifference": 12,
-        "upcoming": 1
+        "goalsAgainst": 34,
+        "goalDifference": 11,
+        "upcoming": 0
       },
       "recentMatches": [
+        {
+          "date": "2026-11-28",
+          "stage": "Clausura - Quarter-finals",
+          "home": "Instituto",
+          "away": "River",
+          "score": "0-1"
+        },
         {
           "date": "2026-11-22",
           "stage": "Clausura - 8th Finals",
@@ -42248,13 +42301,6 @@
           "home": "Instituto",
           "away": "Riestra",
           "score": "1-0"
-        },
-        {
-          "date": "2026-10-16",
-          "stage": "Clausura",
-          "home": "Def y Justicia",
-          "away": "Instituto",
-          "score": "0-1"
         }
       ]
     },
@@ -42501,16 +42547,23 @@
       "logo": "assets/icons/escudos/river.svg",
       "homeVenue": "Estadio Monumental",
       "stats": {
-        "played": 37,
-        "won": 21,
+        "played": 38,
+        "won": 22,
         "drawn": 4,
         "lost": 12,
-        "goalsFor": 57,
+        "goalsFor": 58,
         "goalsAgainst": 35,
-        "goalDifference": 22,
+        "goalDifference": 23,
         "upcoming": 1
       },
       "recentMatches": [
+        {
+          "date": "2026-11-28",
+          "stage": "Clausura - Quarter-finals",
+          "home": "Instituto",
+          "away": "River",
+          "score": "0-1"
+        },
         {
           "date": "2026-11-22",
           "stage": "Clausura - 8th Finals",
@@ -42538,13 +42591,6 @@
           "home": "River",
           "away": "Racing",
           "score": "1-0"
-        },
-        {
-          "date": "2026-10-18",
-          "stage": "Clausura",
-          "home": "Belgrano",
-          "away": "River",
-          "score": "0-3"
         }
       ]
     },
@@ -42907,16 +42953,23 @@
       "logo": "assets/icons/escudos/velez.svg",
       "homeVenue": "Estadio José Amalfitani",
       "stats": {
-        "played": 34,
+        "played": 35,
         "won": 15,
         "drawn": 14,
-        "lost": 5,
-        "goalsFor": 48,
-        "goalsAgainst": 33,
-        "goalDifference": 15,
-        "upcoming": 1
+        "lost": 6,
+        "goalsFor": 50,
+        "goalsAgainst": 37,
+        "goalDifference": 13,
+        "upcoming": 0
       },
       "recentMatches": [
+        {
+          "date": "2026-11-28",
+          "stage": "Clausura - Quarter-finals",
+          "home": "Vélez",
+          "away": "Independiente",
+          "score": "2-4"
+        },
         {
           "date": "2026-11-20",
           "stage": "Clausura - 8th Finals",
@@ -42944,13 +42997,6 @@
           "home": "Córdoba SdE",
           "away": "Vélez",
           "score": "0-5"
-        },
-        {
-          "date": "2026-10-17",
-          "stage": "Clausura",
-          "home": "Vélez",
-          "away": "Gim Mendoza",
-          "score": "1-0"
         }
       ]
     }
