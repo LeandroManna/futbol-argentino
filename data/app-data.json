@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:24:41",
+  "generatedAt": "2026-11-30T23:34:14",
   "signature": {
     "name": "leandro manna",
     "portfolio": "https://leandromanna.com"
@@ -7,9 +7,9 @@
   "summary": {
     "matches": 509,
     "teams": 30,
-    "played": 506,
+    "played": 507,
     "fixtures": 2,
-    "playing": 1,
+    "playing": 0,
     "stages": {
       "Apertura": 240,
       "Apertura - 8th Finals": 8,
@@ -41175,8 +41175,8 @@
       "week": "Eliminatoria",
       "stage": "Clausura - Quarter-finals",
       "stageId": "8l2tv8pm4j3pfhyro0q5s4opg",
-      "status": "Playing",
-      "winner": null,
+      "status": "Played",
+      "winner": "home",
       "home": {
         "id": "ciqt22ivoc48zj62detdyh1mm",
         "name": "Boca Juniors",
@@ -41198,7 +41198,7 @@
         "logo": "assets/icons/escudos/gimnasia-la-plata.svg"
       },
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0,
         "htHome": 0,
         "htAway": 0
@@ -41211,7 +41211,7 @@
         "lng": "-58.364637494"
       },
       "cardsCount": 4,
-      "substitutionsCount": 5
+      "substitutionsCount": 12
     },
     {
       "id": "1c8d9tawqpovhvp9zflkwm5n8",
@@ -41233,14 +41233,14 @@
         "logo": "assets/icons/escudos/rosario-central.svg"
       },
       "away": {
-        "id": null,
-        "name": null,
-        "clubName": null,
-        "shortName": null,
-        "officialName": null,
-        "code": null,
-        "nickname": null,
-        "logo": null
+        "id": "ciqt22ivoc48zj62detdyh1mm",
+        "name": "Boca Juniors",
+        "clubName": "Boca Juniors",
+        "shortName": "Boca",
+        "officialName": "CA Boca Juniors",
+        "code": "BOC",
+        "nickname": "Xeneize",
+        "logo": "assets/icons/escudos/boca.svg"
       },
       "score": {
         "home": null,
@@ -41664,16 +41664,23 @@
       "logo": "assets/icons/escudos/boca.svg",
       "homeVenue": "Estadio Alberto José Armando",
       "stats": {
-        "played": 34,
-        "won": 18,
+        "played": 35,
+        "won": 19,
         "drawn": 12,
         "lost": 4,
-        "goalsFor": 50,
+        "goalsFor": 51,
         "goalsAgainst": 26,
-        "goalDifference": 24,
-        "upcoming": 0
+        "goalDifference": 25,
+        "upcoming": 1
       },
       "recentMatches": [
+        {
+          "date": "2026-11-29",
+          "stage": "Clausura - Quarter-finals",
+          "home": "Boca",
+          "away": "GELP",
+          "score": "1-0"
+        },
         {
           "date": "2026-11-25",
           "stage": "Clausura - 8th Finals",
@@ -41701,13 +41708,6 @@
           "home": "Independiente",
           "away": "Boca",
           "score": "0-1"
-        },
-        {
-          "date": "2026-10-16",
-          "stage": "Clausura",
-          "home": "Boca",
-          "away": "Talleres",
-          "score": "2-1"
         }
       ]
     },
@@ -42012,16 +42012,23 @@
       "logo": "assets/icons/escudos/gimnasia-la-plata.svg",
       "homeVenue": "Estadio Juan Carmelo Zerillo",
       "stats": {
-        "played": 35,
+        "played": 36,
         "won": 19,
         "drawn": 6,
-        "lost": 10,
+        "lost": 11,
         "goalsFor": 49,
-        "goalsAgainst": 43,
-        "goalDifference": 6,
+        "goalsAgainst": 44,
+        "goalDifference": 5,
         "upcoming": 0
       },
       "recentMatches": [
+        {
+          "date": "2026-11-29",
+          "stage": "Clausura - Quarter-finals",
+          "home": "Boca",
+          "away": "GELP",
+          "score": "1-0"
+        },
         {
           "date": "2026-11-23",
           "stage": "Clausura - 8th Finals",
@@ -42049,13 +42056,6 @@
           "home": "GELP",
           "away": "Sarmiento",
           "score": "2-0"
-        },
-        {
-          "date": "2026-10-15",
-          "stage": "Clausura",
-          "home": "Huracán",
-          "away": "GELP",
-          "score": "1-2"
         }
       ]
     },
