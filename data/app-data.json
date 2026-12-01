@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:34:14",
+  "generatedAt": "2026-12-01T12:15:48",
   "signature": {
     "name": "leandro manna",
     "portfolio": "https://leandromanna.com"
@@ -41249,11 +41249,11 @@
         "htAway": null
       },
       "venue": {
-        "id": null,
-        "name": null,
-        "shortName": null,
-        "lat": null,
-        "lng": null
+        "id": "8sgezad3ax5yejy1c7m6wl0q6",
+        "name": "Estadio Gigante de Arroyito",
+        "shortName": "Estadio Gigante de Arroyito",
+        "lat": "-32.913990521",
+        "lng": "-60.674561262"
       },
       "cardsCount": 0,
       "substitutionsCount": 0
