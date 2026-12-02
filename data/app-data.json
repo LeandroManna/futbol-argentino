@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:15:48",
+  "generatedAt": "2026-12-02T11:05:59",
   "signature": {
     "name": "leandro manna",
     "portfolio": "https://leandromanna.com"
@@ -41214,54 +41214,9 @@
       "substitutionsCount": 12
     },
     {
-      "id": "1c8d9tawqpovhvp9zflkwm5n8",
-      "date": "2026-12-06Z",
-      "time": "",
-      "week": "Eliminatoria",
-      "stage": "Clausura - Semi-finals",
-      "stageId": "8l9uf19lpifo6mxqdi00nksus",
-      "status": "Fixture",
-      "winner": null,
-      "home": {
-        "id": "e8ma1lonj51sqmwy00mwnw1ke",
-        "name": "Rosario Central",
-        "clubName": "Rosario Central",
-        "shortName": "Rosario",
-        "officialName": "CA Rosario Central",
-        "code": "ROS",
-        "nickname": "Canalla",
-        "logo": "assets/icons/escudos/rosario-central.svg"
-      },
-      "away": {
-        "id": "ciqt22ivoc48zj62detdyh1mm",
-        "name": "Boca Juniors",
-        "clubName": "Boca Juniors",
-        "shortName": "Boca",
-        "officialName": "CA Boca Juniors",
-        "code": "BOC",
-        "nickname": "Xeneize",
-        "logo": "assets/icons/escudos/boca.svg"
-      },
-      "score": {
-        "home": null,
-        "away": null,
-        "htHome": null,
-        "htAway": null
-      },
-      "venue": {
-        "id": "8sgezad3ax5yejy1c7m6wl0q6",
-        "name": "Estadio Gigante de Arroyito",
-        "shortName": "Estadio Gigante de Arroyito",
-        "lat": "-32.913990521",
-        "lng": "-60.674561262"
-      },
-      "cardsCount": 0,
-      "substitutionsCount": 0
-    },
-    {
       "id": "8y1fxvfn6o9nuhdss1fum3k0k",
-      "date": "2026-12-06Z",
-      "time": "",
+      "date": "2026-12-06",
+      "time": "19:00",
       "week": "Eliminatoria",
       "stage": "Clausura - Semi-finals",
       "stageId": "8l9uf19lpifo6mxqdi00nksus",
@@ -41299,6 +41254,51 @@
         "shortName": "Estadio Monumental",
         "lat": "-34.545325187",
         "lng": "-58.449722528"
+      },
+      "cardsCount": 0,
+      "substitutionsCount": 0
+    },
+    {
+      "id": "1c8d9tawqpovhvp9zflkwm5n8",
+      "date": "2026-12-06",
+      "time": "22:00",
+      "week": "Eliminatoria",
+      "stage": "Clausura - Semi-finals",
+      "stageId": "8l9uf19lpifo6mxqdi00nksus",
+      "status": "Fixture",
+      "winner": null,
+      "home": {
+        "id": "e8ma1lonj51sqmwy00mwnw1ke",
+        "name": "Rosario Central",
+        "clubName": "Rosario Central",
+        "shortName": "Rosario",
+        "officialName": "CA Rosario Central",
+        "code": "ROS",
+        "nickname": "Canalla",
+        "logo": "assets/icons/escudos/rosario-central.svg"
+      },
+      "away": {
+        "id": "ciqt22ivoc48zj62detdyh1mm",
+        "name": "Boca Juniors",
+        "clubName": "Boca Juniors",
+        "shortName": "Boca",
+        "officialName": "CA Boca Juniors",
+        "code": "BOC",
+        "nickname": "Xeneize",
+        "logo": "assets/icons/escudos/boca.svg"
+      },
+      "score": {
+        "home": null,
+        "away": null,
+        "htHome": null,
+        "htAway": null
+      },
+      "venue": {
+        "id": "8sgezad3ax5yejy1c7m6wl0q6",
+        "name": "Estadio Gigante de Arroyito",
+        "shortName": "Estadio Gigante de Arroyito",
+        "lat": "-32.913990521",
+        "lng": "-60.674561262"
       },
       "cardsCount": 0,
       "substitutionsCount": 0
