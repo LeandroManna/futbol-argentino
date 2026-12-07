@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:57:23",
+  "generatedAt": "2026-12-07T02:24:36",
   "signature": {
     "name": "leandro manna",
     "portfolio": "https://leandromanna.com"
@@ -34,7 +34,7 @@
       "endDate": "2026-12-14Z",
       "name": "2026"
     },
-    "lastUpdated": "2026-12-03T03:05:23Z",
+    "lastUpdated": "2026-12-07T02:17:00Z",
     "stages": [
       {
         "id": "8jk6tta4w03e78qqgyv1t0n4k",
@@ -7279,75 +7279,6 @@
                 {
                   "rank": 12,
                   "rankStatus": null,
-                  "teamId": "8bh6iyg42ta2y8mgkkgd2hy6o",
-                  "team": "CA Barracas Central",
-                  "clubName": "Barracas Central",
-                  "shortName": "Barracas",
-                  "code": "BAC",
-                  "logo": "assets/icons/escudos/barracas-central.svg",
-                  "points": null,
-                  "played": 105,
-                  "won": null,
-                  "drawn": null,
-                  "lost": null,
-                  "goalsFor": 106,
-                  "goalsAgainst": 111,
-                  "goalDifference": -5,
-                  "lastSix": null,
-                  "relegationAverage": 1.38,
-                  "relegation": {
-                    "played": 105,
-                    "points": 145,
-                    "average": 1.38,
-                    "goalsFor": 106,
-                    "goalsAgainst": 111,
-                    "goalDifference": -5,
-                    "seasons": [
-                      {
-                        "id": "534vuyemq3e4biv283g33zf2s",
-                        "startDate": "2024-01-25Z",
-                        "endDate": "2024-12-17Z",
-                        "name": "2024",
-                        "matchesPlayed": 41,
-                        "matchesWon": 11,
-                        "matchesLost": 14,
-                        "matchesDraw": 16,
-                        "goalsPro": 35,
-                        "goalsAgainst": 48,
-                        "points": 49
-                      },
-                      {
-                        "id": "3l4bzc8syz1ea2dnv453kp89g",
-                        "startDate": "2025-01-23Z",
-                        "endDate": "2025-12-14Z",
-                        "name": "2025",
-                        "matchesPlayed": 32,
-                        "matchesWon": 12,
-                        "matchesLost": 7,
-                        "matchesDraw": 13,
-                        "goalsPro": 39,
-                        "goalsAgainst": 35,
-                        "points": 49
-                      },
-                      {
-                        "id": "8v84l9nq3d5t0j4gb781i3llg",
-                        "startDate": "2026-01-22Z",
-                        "endDate": "2026-12-14Z",
-                        "name": "2026",
-                        "matchesPlayed": 32,
-                        "matchesWon": 12,
-                        "matchesLost": 9,
-                        "matchesDraw": 11,
-                        "goalsPro": 32,
-                        "goalsAgainst": 28,
-                        "points": 47
-                      }
-                    ]
-                  }
-                },
-                {
-                  "rank": 13,
-                  "rankStatus": null,
                   "teamId": "ajeh0pq7dtphe0btz4wc4xb0g",
                   "team": "CA Talleres",
                   "clubName": "Talleres de Córdoba",
@@ -7410,6 +7341,75 @@
                         "goalsPro": 34,
                         "goalsAgainst": 36,
                         "points": 39
+                      }
+                    ]
+                  }
+                },
+                {
+                  "rank": 13,
+                  "rankStatus": null,
+                  "teamId": "8bh6iyg42ta2y8mgkkgd2hy6o",
+                  "team": "CA Barracas Central",
+                  "clubName": "Barracas Central",
+                  "shortName": "Barracas",
+                  "code": "BAC",
+                  "logo": "assets/icons/escudos/barracas-central.svg",
+                  "points": null,
+                  "played": 105,
+                  "won": null,
+                  "drawn": null,
+                  "lost": null,
+                  "goalsFor": 106,
+                  "goalsAgainst": 111,
+                  "goalDifference": -5,
+                  "lastSix": null,
+                  "relegationAverage": 1.38,
+                  "relegation": {
+                    "played": 105,
+                    "points": 145,
+                    "average": 1.38,
+                    "goalsFor": 106,
+                    "goalsAgainst": 111,
+                    "goalDifference": -5,
+                    "seasons": [
+                      {
+                        "id": "534vuyemq3e4biv283g33zf2s",
+                        "startDate": "2024-01-25Z",
+                        "endDate": "2024-12-17Z",
+                        "name": "2024",
+                        "matchesPlayed": 41,
+                        "matchesWon": 11,
+                        "matchesLost": 14,
+                        "matchesDraw": 16,
+                        "goalsPro": 35,
+                        "goalsAgainst": 48,
+                        "points": 49
+                      },
+                      {
+                        "id": "3l4bzc8syz1ea2dnv453kp89g",
+                        "startDate": "2025-01-23Z",
+                        "endDate": "2025-12-14Z",
+                        "name": "2025",
+                        "matchesPlayed": 32,
+                        "matchesWon": 12,
+                        "matchesLost": 7,
+                        "matchesDraw": 13,
+                        "goalsPro": 39,
+                        "goalsAgainst": 35,
+                        "points": 49
+                      },
+                      {
+                        "id": "8v84l9nq3d5t0j4gb781i3llg",
+                        "startDate": "2026-01-22Z",
+                        "endDate": "2026-12-14Z",
+                        "name": "2026",
+                        "matchesPlayed": 32,
+                        "matchesWon": 12,
+                        "matchesLost": 9,
+                        "matchesDraw": 11,
+                        "goalsPro": 32,
+                        "goalsAgainst": 28,
+                        "points": 47
                       }
                     ]
                   }
@@ -16444,75 +16444,6 @@
                 {
                   "rank": 12,
                   "rankStatus": null,
-                  "teamId": "8bh6iyg42ta2y8mgkkgd2hy6o",
-                  "team": "CA Barracas Central",
-                  "clubName": "Barracas Central",
-                  "shortName": "Barracas",
-                  "code": "BAC",
-                  "logo": "assets/icons/escudos/barracas-central.svg",
-                  "points": null,
-                  "played": 105,
-                  "won": null,
-                  "drawn": null,
-                  "lost": null,
-                  "goalsFor": 106,
-                  "goalsAgainst": 111,
-                  "goalDifference": -5,
-                  "lastSix": null,
-                  "relegationAverage": 1.38,
-                  "relegation": {
-                    "played": 105,
-                    "points": 145,
-                    "average": 1.38,
-                    "goalsFor": 106,
-                    "goalsAgainst": 111,
-                    "goalDifference": -5,
-                    "seasons": [
-                      {
-                        "id": "534vuyemq3e4biv283g33zf2s",
-                        "startDate": "2024-01-25Z",
-                        "endDate": "2024-12-17Z",
-                        "name": "2024",
-                        "matchesPlayed": 41,
-                        "matchesWon": 11,
-                        "matchesLost": 14,
-                        "matchesDraw": 16,
-                        "goalsPro": 35,
-                        "goalsAgainst": 48,
-                        "points": 49
-                      },
-                      {
-                        "id": "3l4bzc8syz1ea2dnv453kp89g",
-                        "startDate": "2025-01-23Z",
-                        "endDate": "2025-12-14Z",
-                        "name": "2025",
-                        "matchesPlayed": 32,
-                        "matchesWon": 12,
-                        "matchesLost": 7,
-                        "matchesDraw": 13,
-                        "goalsPro": 39,
-                        "goalsAgainst": 35,
-                        "points": 49
-                      },
-                      {
-                        "id": "8v84l9nq3d5t0j4gb781i3llg",
-                        "startDate": "2026-01-22Z",
-                        "endDate": "2026-12-14Z",
-                        "name": "2026",
-                        "matchesPlayed": 32,
-                        "matchesWon": 12,
-                        "matchesLost": 9,
-                        "matchesDraw": 11,
-                        "goalsPro": 32,
-                        "goalsAgainst": 28,
-                        "points": 47
-                      }
-                    ]
-                  }
-                },
-                {
-                  "rank": 13,
-                  "rankStatus": null,
                   "teamId": "ajeh0pq7dtphe0btz4wc4xb0g",
                   "team": "CA Talleres",
                   "clubName": "Talleres de Córdoba",
@@ -16575,6 +16506,75 @@
                         "goalsPro": 34,
                         "goalsAgainst": 36,
                         "points": 39
+                      }
+                    ]
+                  }
+                },
+                {
+                  "rank": 13,
+                  "rankStatus": null,
+                  "teamId": "8bh6iyg42ta2y8mgkkgd2hy6o",
+                  "team": "CA Barracas Central",
+                  "clubName": "Barracas Central",
+                  "shortName": "Barracas",
+                  "code": "BAC",
+                  "logo": "assets/icons/escudos/barracas-central.svg",
+                  "points": null,
+                  "played": 105,
+                  "won": null,
+                  "drawn": null,
+                  "lost": null,
+                  "goalsFor": 106,
+                  "goalsAgainst": 111,
+                  "goalDifference": -5,
+                  "lastSix": null,
+                  "relegationAverage": 1.38,
+                  "relegation": {
+                    "played": 105,
+                    "points": 145,
+                    "average": 1.38,
+                    "goalsFor": 106,
+                    "goalsAgainst": 111,
+                    "goalDifference": -5,
+                    "seasons": [
+                      {
+                        "id": "534vuyemq3e4biv283g33zf2s",
+                        "startDate": "2024-01-25Z",
+                        "endDate": "2024-12-17Z",
+                        "name": "2024",
+                        "matchesPlayed": 41,
+                        "matchesWon": 11,
+                        "matchesLost": 14,
+                        "matchesDraw": 16,
+                        "goalsPro": 35,
+                        "goalsAgainst": 48,
+                        "points": 49
+                      },
+                      {
+                        "id": "3l4bzc8syz1ea2dnv453kp89g",
+                        "startDate": "2025-01-23Z",
+                        "endDate": "2025-12-14Z",
+                        "name": "2025",
+                        "matchesPlayed": 32,
+                        "matchesWon": 12,
+                        "matchesLost": 7,
+                        "matchesDraw": 13,
+                        "goalsPro": 39,
+                        "goalsAgainst": 35,
+                        "points": 49
+                      },
+                      {
+                        "id": "8v84l9nq3d5t0j4gb781i3llg",
+                        "startDate": "2026-01-22Z",
+                        "endDate": "2026-12-14Z",
+                        "name": "2026",
+                        "matchesPlayed": 32,
+                        "matchesWon": 12,
+                        "matchesLost": 9,
+                        "matchesDraw": 11,
+                        "goalsPro": 32,
+                        "goalsAgainst": 28,
+                        "points": 47
                       }
                     ]
                   }
