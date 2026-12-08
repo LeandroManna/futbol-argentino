@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:55:40",
+  "generatedAt": "2026-12-08T01:33:44",
   "signature": {
     "name": "leandro manna",
     "portfolio": "https://leandromanna.com"
@@ -7,9 +7,9 @@
   "summary": {
     "matches": 510,
     "teams": 30,
-    "played": 508,
+    "played": 509,
     "fixtures": 1,
-    "playing": 1,
+    "playing": 0,
     "stages": {
       "Apertura": 240,
       "Apertura - 8th Finals": 8,
@@ -41266,8 +41266,8 @@
       "week": "Eliminatoria",
       "stage": "Clausura - Semi-finals",
       "stageId": "8l9uf19lpifo6mxqdi00nksus",
-      "status": "Playing",
-      "winner": null,
+      "status": "Played",
+      "winner": "home",
       "home": {
         "id": "e8ma1lonj51sqmwy00mwnw1ke",
         "name": "Rosario Central",
@@ -41301,27 +41301,27 @@
         "lat": "-32.913990521",
         "lng": "-60.674561262"
       },
-      "cardsCount": 0,
-      "substitutionsCount": 2
+      "cardsCount": 6,
+      "substitutionsCount": 8
     },
     {
       "id": "67smmmj9bn9o5njvbwdte50yc",
-      "date": "2026-12-12Z",
-      "time": "",
+      "date": "2026-12-12",
+      "time": "19:00",
       "week": "Eliminatoria",
       "stage": "Clausura - Final",
       "stageId": "8lgqytsslaq8dm130faptbfv8",
       "status": "Fixture",
       "winner": null,
       "home": {
-        "id": null,
-        "name": null,
-        "clubName": null,
-        "shortName": null,
-        "officialName": null,
-        "code": null,
-        "nickname": null,
-        "logo": null
+        "id": "e8ma1lonj51sqmwy00mwnw1ke",
+        "name": "Rosario Central",
+        "clubName": "Rosario Central",
+        "shortName": "Rosario",
+        "officialName": "CA Rosario Central",
+        "code": "ROS",
+        "nickname": "Canalla",
+        "logo": "assets/icons/escudos/rosario-central.svg"
       },
       "away": {
         "id": "115foion8jwrvp2e7xif675kx",
@@ -41710,16 +41710,23 @@
       "logo": "assets/icons/escudos/boca.svg",
       "homeVenue": "Estadio Alberto José Armando",
       "stats": {
-        "played": 35,
+        "played": 36,
         "won": 19,
         "drawn": 12,
-        "lost": 4,
+        "lost": 5,
         "goalsFor": 51,
-        "goalsAgainst": 26,
-        "goalDifference": 25,
+        "goalsAgainst": 28,
+        "goalDifference": 23,
         "upcoming": 0
       },
       "recentMatches": [
+        {
+          "date": "2026-12-06",
+          "stage": "Clausura - Semi-finals",
+          "home": "Rosario",
+          "away": "Boca",
+          "score": "2-0"
+        },
         {
           "date": "2026-11-29",
           "stage": "Clausura - Quarter-finals",
@@ -41747,13 +41754,6 @@
           "home": "Boca",
           "away": "River",
           "score": "1-0"
-        },
-        {
-          "date": "2026-10-25",
-          "stage": "Clausura",
-          "home": "Independiente",
-          "away": "Boca",
-          "score": "0-1"
         }
       ]
     },
@@ -42696,16 +42696,23 @@
       "logo": "assets/icons/escudos/rosario-central.svg",
       "homeVenue": "Estadio Gigante de Arroyito",
       "stats": {
-        "played": 37,
-        "won": 22,
+        "played": 38,
+        "won": 23,
         "drawn": 8,
         "lost": 7,
-        "goalsFor": 59,
+        "goalsFor": 61,
         "goalsAgainst": 36,
-        "goalDifference": 23,
-        "upcoming": 0
+        "goalDifference": 25,
+        "upcoming": 1
       },
       "recentMatches": [
+        {
+          "date": "2026-12-06",
+          "stage": "Clausura - Semi-finals",
+          "home": "Rosario",
+          "away": "Boca",
+          "score": "2-0"
+        },
         {
           "date": "2026-11-29",
           "stage": "Clausura - Quarter-finals",
@@ -42733,13 +42740,6 @@
           "home": "Sarmiento",
           "away": "Rosario",
           "score": "1-2"
-        },
-        {
-          "date": "2026-10-24",
-          "stage": "Clausura",
-          "home": "Rosario",
-          "away": "Huracán",
-          "score": "2-0"
         }
       ]
     },
