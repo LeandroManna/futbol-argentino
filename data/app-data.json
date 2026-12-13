@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:10:34",
+  "generatedAt": "2026-12-13T17:46:56",
   "signature": {
     "name": "leandro manna",
     "portfolio": "https://leandromanna.com"
@@ -7,9 +7,9 @@
   "summary": {
     "matches": 510,
     "teams": 30,
-    "played": 509,
+    "played": 510,
     "fixtures": 0,
-    "playing": 1,
+    "playing": 0,
     "stages": {
       "Apertura": 240,
       "Apertura - 8th Finals": 8,
@@ -35,7 +35,7 @@
       "endDate": "2026-12-12Z",
       "name": "2026"
     },
-    "lastUpdated": "2026-12-12T23:54:52Z",
+    "lastUpdated": "2026-12-13T00:55:15Z",
     "stages": [
       {
         "id": "8jk6tta4w03e78qqgyv1t0n4k",
@@ -41311,8 +41311,8 @@
       "week": "Eliminatoria",
       "stage": "Clausura - Final",
       "stageId": "8lgqytsslaq8dm130faptbfv8",
-      "status": "Playing",
-      "winner": null,
+      "status": "Played",
+      "winner": "away",
       "home": {
         "id": "e8ma1lonj51sqmwy00mwnw1ke",
         "name": "Rosario Central",
@@ -41334,8 +41334,8 @@
         "logo": "assets/icons/escudos/river.svg"
       },
       "score": {
-        "home": 0,
-        "away": 0,
+        "home": 2,
+        "away": 4,
         "htHome": 0,
         "htAway": 0
       },
@@ -41347,7 +41347,7 @@
         "lng": "-57.989015579"
       },
       "cardsCount": 3,
-      "substitutionsCount": 7
+      "substitutionsCount": 12
     }
   ],
   "teams": [
@@ -42638,16 +42638,23 @@
       "logo": "assets/icons/escudos/river.svg",
       "homeVenue": "Estadio Monumental",
       "stats": {
-        "played": 39,
-        "won": 23,
+        "played": 40,
+        "won": 24,
         "drawn": 4,
         "lost": 12,
-        "goalsFor": 64,
-        "goalsAgainst": 36,
-        "goalDifference": 28,
+        "goalsFor": 68,
+        "goalsAgainst": 38,
+        "goalDifference": 30,
         "upcoming": 0
       },
       "recentMatches": [
+        {
+          "date": "2026-12-12",
+          "stage": "Clausura - Final",
+          "home": "Rosario",
+          "away": "River",
+          "score": "2-4"
+        },
         {
           "date": "2026-12-06",
           "stage": "Clausura - Semi-finals",
@@ -42675,13 +42682,6 @@
           "home": "Aldosivi",
           "away": "River",
           "score": "0-2"
-        },
-        {
-          "date": "2026-11-01",
-          "stage": "Clausura",
-          "home": "Boca",
-          "away": "River",
-          "score": "1-0"
         }
       ]
     },
@@ -42696,16 +42696,23 @@
       "logo": "assets/icons/escudos/rosario-central.svg",
       "homeVenue": "Estadio Gigante de Arroyito",
       "stats": {
-        "played": 38,
+        "played": 39,
         "won": 23,
         "drawn": 8,
-        "lost": 7,
-        "goalsFor": 61,
-        "goalsAgainst": 36,
-        "goalDifference": 25,
+        "lost": 8,
+        "goalsFor": 63,
+        "goalsAgainst": 40,
+        "goalDifference": 23,
         "upcoming": 0
       },
       "recentMatches": [
+        {
+          "date": "2026-12-12",
+          "stage": "Clausura - Final",
+          "home": "Rosario",
+          "away": "River",
+          "score": "2-4"
+        },
         {
           "date": "2026-12-06",
           "stage": "Clausura - Semi-finals",
@@ -42733,13 +42740,6 @@
           "home": "Rosario",
           "away": "Estudiantes RC",
           "score": "2-0"
-        },
-        {
-          "date": "2026-10-30",
-          "stage": "Clausura",
-          "home": "Sarmiento",
-          "away": "Rosario",
-          "score": "1-2"
         }
       ]
     },
