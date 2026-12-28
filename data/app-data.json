@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:19:21",
+  "generatedAt": "2026-12-28T14:43:11",
   "signature": {
     "name": "leandro manna",
     "portfolio": "https://leandromanna.com"
@@ -35,7 +35,7 @@
       "endDate": "2026-12-12Z",
       "name": "2026"
     },
-    "lastUpdated": "2026-12-13T00:55:15Z",
+    "lastUpdated": "2026-12-28T00:53:07Z",
     "stages": [
       {
         "id": "8jk6tta4w03e78qqgyv1t0n4k",
@@ -8640,7 +8640,7 @@
                 },
                 {
                   "rank": 3,
-                  "rankStatus": "CONMEBOL Libertadores Qualifiers",
+                  "rankStatus": "CONMEBOL Libertadores",
                   "teamId": "7tev5pifn8hdy4vlts0coha1b",
                   "team": "AA Argentinos Juniors",
                   "clubName": "Argentinos Juniors",
@@ -8661,7 +8661,7 @@
                 },
                 {
                   "rank": 4,
-                  "rankStatus": "CONMEBOL Sudamericana",
+                  "rankStatus": "CONMEBOL Libertadores Qualifiers",
                   "teamId": "8inprqnxjps9ckiamn3cfoo8v",
                   "team": "CS Independiente Rivadavia",
                   "clubName": "Independiente Rivadavia",
@@ -8724,7 +8724,7 @@
                 },
                 {
                   "rank": 7,
-                  "rankStatus": "CONMEBOL Sudamericana",
+                  "rankStatus": "CONMEBOL Libertadores",
                   "teamId": "115foion8jwrvp2e7xif675kx",
                   "team": "CA River Plate",
                   "clubName": "River Plate",
@@ -8808,7 +8808,7 @@
                 },
                 {
                   "rank": 11,
-                  "rankStatus": null,
+                  "rankStatus": "CONMEBOL Sudamericana",
                   "teamId": "91j32z6ga16tjj140ss2i24mt",
                   "team": "Club Estudiantes de La Plata",
                   "clubName": "Estudiantes",
@@ -8829,7 +8829,7 @@
                 },
                 {
                   "rank": 12,
-                  "rankStatus": null,
+                  "rankStatus": "CONMEBOL Sudamericana",
                   "teamId": "8bh6iyg42ta2y8mgkkgd2hy6o",
                   "team": "CA Barracas Central",
                   "clubName": "Barracas Central",
@@ -9081,7 +9081,7 @@
                 },
                 {
                   "rank": 24,
-                  "rankStatus": null,
+                  "rankStatus": "CONMEBOL Libertadores",
                   "teamId": "d08q2rnrt7mss1axbuu595tyu",
                   "team": "CA Platense",
                   "clubName": "Platense",
@@ -9186,7 +9186,7 @@
                 },
                 {
                   "rank": 29,
-                  "rankStatus": null,
+                  "rankStatus": "Relegation",
                   "teamId": "daclh04s6dduu6f9yw7fm8w6r",
                   "team": "CA Aldosivi",
                   "clubName": "Aldosivi",
@@ -17805,7 +17805,7 @@
                 },
                 {
                   "rank": 3,
-                  "rankStatus": "CONMEBOL Libertadores Qualifiers",
+                  "rankStatus": "CONMEBOL Libertadores",
                   "teamId": "7tev5pifn8hdy4vlts0coha1b",
                   "team": "AA Argentinos Juniors",
                   "clubName": "Argentinos Juniors",
@@ -17826,7 +17826,7 @@
                 },
                 {
                   "rank": 4,
-                  "rankStatus": "CONMEBOL Sudamericana",
+                  "rankStatus": "CONMEBOL Libertadores Qualifiers",
                   "teamId": "8inprqnxjps9ckiamn3cfoo8v",
                   "team": "CS Independiente Rivadavia",
                   "clubName": "Independiente Rivadavia",
@@ -17889,7 +17889,7 @@
                 },
                 {
                   "rank": 7,
-                  "rankStatus": "CONMEBOL Sudamericana",
+                  "rankStatus": "CONMEBOL Libertadores",
                   "teamId": "115foion8jwrvp2e7xif675kx",
                   "team": "CA River Plate",
                   "clubName": "River Plate",
@@ -17973,7 +17973,7 @@
                 },
                 {
                   "rank": 11,
-                  "rankStatus": null,
+                  "rankStatus": "CONMEBOL Sudamericana",
                   "teamId": "91j32z6ga16tjj140ss2i24mt",
                   "team": "Club Estudiantes de La Plata",
                   "clubName": "Estudiantes",
@@ -17994,7 +17994,7 @@
                 },
                 {
                   "rank": 12,
-                  "rankStatus": null,
+                  "rankStatus": "CONMEBOL Sudamericana",
                   "teamId": "8bh6iyg42ta2y8mgkkgd2hy6o",
                   "team": "CA Barracas Central",
                   "clubName": "Barracas Central",
@@ -18246,7 +18246,7 @@
                 },
                 {
                   "rank": 24,
-                  "rankStatus": null,
+                  "rankStatus": "CONMEBOL Libertadores",
                   "teamId": "d08q2rnrt7mss1axbuu595tyu",
                   "team": "CA Platense",
                   "clubName": "Platense",
@@ -18351,7 +18351,7 @@
                 },
                 {
                   "rank": 29,
-                  "rankStatus": null,
+                  "rankStatus": "Relegation",
                   "teamId": "daclh04s6dduu6f9yw7fm8w6r",
                   "team": "CA Aldosivi",
                   "clubName": "Aldosivi",
